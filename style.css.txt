@@ -1,0 +1,108 @@
+*{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif, Tahoma, sans-serif;
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    width: 100%;
+}
+#body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100dvh;
+    background-color: rgb(0, 0%, 95%);
+    padding: 16px;
+    
+}
+
+#calculator{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: olive;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 420px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+#display{
+    width: 100%;
+    padding: 20px;
+    font-size: 25px;
+    border: none;
+    text-align: left;
+    background-color: rgba(0, 0, 0, 0.817);
+    color: white;
+}
+
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    padding: 4px;
+}
+button{
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+    border: none;
+    background:rgba(255, 255, 255, 0.048);
+    backdrop-filter:blur();
+    -webkit-backdrop-filter:blur();
+    border:1px solid rgba(255,255,255,0.3);
+    box-shadow:
+        0 5px 30px rgba(0,0,0,0.2),
+        inset 0 1px 1px rgba(200,200,200,0.6);
+        font-weight: bold;
+        cursor: pointer;
+        color: rgba(237, 239, 246, 0.909);
+        font-size: 2.5rem;
+
+
+}
+button:hover{
+    background-color:rgba(255, 255, 255, 0.347);
+    backdrop-filter:blur();
+    -webkit-backdrop-filter:blur();
+    border:1px solid rgba(255, 255, 255, 0.571);
+    box-shadow:
+        0 5px 30px rgba(0,0,0,0.2),
+        inset 0 1px 1px rgba(255,255,255,0.6);;
+}
+button:active{
+    background:rgba(255, 255, 255, 0);
+    backdrop-filter:blur();
+    -webkit-backdrop-filter:blur();
+    border:1px solid rgba(255,255,255,0.3);
+    box-shadow:
+        0 5px 30px rgba(0,0,0,0.2),
+        inset 0 1px 1px rgba(255,255,255,0.6);
+}
+.operator-btn{
+     background:rgba(145, 27, 27, 0.651);
+    backdrop-filter:blur();
+    -webkit-backdrop-filter:blur();
+    border:1px solid rgba(167, 30, 30, 0.667);
+    box-shadow:
+        0 5px 30px rgba(0,0,0,0.2),
+        inset 0 1px 1px rgba(255,255,255,0.6);
+}
+.operator-btn:hover{
+     background:rgba(149, 42, 42, 0.514);
+    backdrop-filter:blur();
+    -webkit-backdrop-filter:blur();
+    border:1px solid rgba(167, 30, 30, 0.667);
+    box-shadow:
+        0 5px 30px rgba(0,0,0,0.2),
+        inset 0 1px 1px rgba(255,255,255,0.6);
+}
+.operator-btn:active{
+    background:rgba(199, 39, 39, 0.441);
+    backdrop-filter:blur();
+    -webkit-backdrop-filter:blur();
+    border:1px solid rgba(223, 84, 84, 0.553);
+    box-shadow:
+        0 5px 30px rgba(0,0,0,0.2),
+        inset 0 1px 1px rgba(255,255,255,0.6);
+}
